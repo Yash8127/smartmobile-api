@@ -154,23 +154,6 @@ Example:
 ```
 GET http://localhost:8080/mobiles
 ```
-
----
-
-## 📸 Screenshots
-
-Add screenshots here after testing your APIs.
-
-Example:
-
-```
-screenshots/
-├── get-all.png
-├── create-mobile.png
-├── update-mobile.png
-└── delete-mobile.png
-```
-
 ---
 
 ## 🔮 Future Enhancements
