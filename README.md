@@ -178,10 +178,11 @@ GET http://localhost:8080/mobiles
 - Spring Boot | REST API | MySQL | Java
 
 GitHub:
-https://github.com/yourusername
+https://github.com/Yash8127
+
 
 LinkedIn:
-https://linkedin.com/in/your-linkedin-profile
+https://linkedin.com/in/yaswanth-gurindapalli
 
 ---
 
